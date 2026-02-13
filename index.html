@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Expense-Tracker</title>
+</head>
+<body>
+ <header>
+     <h1>💰 MyExpense Tracker</h1>
+ </header>
+<form id="expenseForm">
+    <div class="box">
+    <div class="container">
+    <h2 class="Add">Add New Expense</h2>
+  <div class="amount">
+    <label for="expenseAmount">Amount(₹):</label><br>
+    <input type="number" id="expenseAmount" placeholder="100₹" required>
+  </div>
+ <div class="category">
+    <label for="expenseCategory">Category:</label><br>
+    <select id="expenseCategory">
+        <option value="" disabled selected>Select Category</option>
+        <option value="food">Food 🍔</option>
+        <option value="transport">Transport 🚗</option>
+        <option value="entertainment">Entertainment 🎬</option>
+        <option value="shopping">Shopping 🛍️</option>
+        <option value="bills">Bills 💡</option>
+        <option value="health">Health 🏥</option>
+        <option value="other">Other 📦</option>
+    </select>
+  </div>
+  <div class="description">
+   <label for="expenseDescription">Description:</label><br>
+   <input id="expenseDescription" type="text" placeholder="What did You Spend On?" required>
+  </div>
+  <div class="Date">
+   <label for="expenseDate">Date:</label><br>
+   <input type="date" id="expenseDate" required>
+  </div>
+
+  <button type="submit">
+    Add Expense
+  </button>
+  </div>
+  </div>
+  </form>
+ 
+<div class="summary">
+<h2>Summary</h2>
+<div class="tSpent">
+<p class="spent">Total Spent: <span id="totalAmount">₹0</span></p>
+</div>
+
+</div>
+
+
+
+<div class="fcategory">
+    <label for="filterCategory">Filter by Category:</label>
+    <select id="filterCategory">
+        <option value="all" selected>All Categories</option>
+        <option value="food">Food 🍔</option>
+        <option value="transport">Transport 🚗</option>
+        <option value="entertainment">Entertainment 🎬</option>
+        <option value="shopping">Shopping 🛍️</option>
+        <option value="bills">Bills 💡</option>
+        <option value="health">Health 🏥</option>
+        <option value="other">Other 📦</option>
+    </select>
+</div>
+
+<h3 class="emptyMessage">📊 No expenses yet!</h3>
+
+<div id="expenseList">
+
+</div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
+
